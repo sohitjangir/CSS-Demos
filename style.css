@@ -1,0 +1,778 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+}
+/* header part */
+.header{
+    position: sticky;
+    top: 0;
+    width: 96.3%;
+    background-color: black;
+    z-index: 1;
+    animation: changeColor linear both;
+    animation-timeline: scroll();
+    animation-range: 0 100px;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 30px;
+    background-image: url(Images/IMG-20260928-WA0021.jpg);
+}
+@keyframes changeColor {
+  from {
+    background: black;
+  }
+
+  to {
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.company-name h1{
+    color: #ffbd50;
+    font-family: "Berkshire Swash", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+/* header navigation part  */
+.header-nav{
+    display: flex;
+}
+/* header navigation link part  */
+.nav-link{
+    margin-right: 20px;
+    padding-top: 10px;
+    display: flex;
+}
+.dropdown{
+    position: relative;
+}
+.dropdown-menu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    width: 250px;
+    z-index: 1;
+}
+.dropdown-menu a{
+    color: #333;
+    display: block;
+    padding: 20px;
+    text-decoration: none;
+}
+.dropdown:hover .dropdown-menu{
+    display: block;
+}
+.dropdown > a{
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+    animation: changeColor-2 linear both;
+    animation-timeline: scroll();
+    animation-range: 0 100px;
+}
+.nav-link > a{
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+    animation: changeColor-2 linear both;
+    animation-timeline: scroll();
+    animation-range: 0 100px;
+}
+.nav-link a:hover{
+    color: #ffbd50;
+    animation: none;
+}
+.dropdown > a:hover{
+    color: #ffbd50;
+}
+.dropdown-menu a:hover{
+    color: #ffbd50;
+}
+@keyframes changeColor-2 {
+  from {
+    color: white;
+  }
+
+  to {
+    color: black;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+}
+/* header social media part  */
+.header-social-media{
+    padding-top: 0px;
+    display: flex;
+    align-items: center;
+}
+.header-social-media span {
+    background-color: #ffbd50;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    font-size: 20px;
+}
+.header-social-media span:hover{
+    background-color: red;
+    color: white;
+}
+/* hero section part  */
+.hero-section{
+    position: relative;
+    background-color: black;
+}
+/* hero section about part  */
+.hero-about{
+    border: 2px solid black;
+    background-image: url(Images/IMG-20260928-WA0021.jpg);
+    height: 825px;
+    text-align: center;
+}
+.hero-about h1{
+    color: white;
+    margin: 15px 0px;
+    font-size: 65px;
+}
+.hero-about p{
+    font-weight: 400;
+    font-size: large;
+    color: white;
+    margin: 20px 0px;
+}
+.register-btn{
+    border: 2px solid #ffbd50;
+    padding: 15px 50px;
+    background-color: #ffbd50;
+    border: none;
+    border-radius: 40px;
+    font-weight: bold;
+}
+.register-btn:hover{
+    cursor: pointer;
+    border: 2px solid #ffbd50;
+    color: #ffbd50;
+    background: transparent;
+
+}
+.discover-btn{
+    border: 2px solid white;
+    padding: 15px 50px;
+    background-color: black;
+    color: white;
+    border-radius: 40px;
+    margin-left: 15px;
+    font-weight: bold;
+}
+.discover-btn:hover{
+    border: 2px solid white;
+    background-color: white;
+    color: black;
+}
+/* hero section register part  */
+.hero-register-form{
+    background-color: #ffbd50;
+    display: flex;
+    justify-content: space-around;
+    padding: 200px 150px 100px 100px;
+}
+/* hero section register form about part  */
+.register-form-about{
+    text-align: left;
+    padding: 30px 0px 30px 30px;
+}
+.register-form-about h1{
+    color: black;
+    font-size: 40px;
+    color: #333;
+}
+.register-form-about p{
+    font-size: 18px;
+    color: #444;
+}
+.register-form-about-list{
+    font-size: 17px;
+    color: #444;
+    list-style: square;
+    padding-left: 15px;
+}
+.register-form-about strong{
+    font-size: 17px;
+    color: #222;
+}
+/* hero section register form part  */
+.basic-details input{
+    width: 500px;
+    height: 45px;
+    margin: 10px;
+    border-radius: 5px;
+    border: 1px solid white;
+    padding-left: 10px;
+    background-color: #ffedd0;
+}
+/* contact form textarea section here  */
+.basic-details textarea{
+    width: 500px;
+    height: 100px;
+    margin: 10px;
+    border-radius: 5px;
+    border: 1px solid white;
+    padding-left: 12px;
+    padding-top: 15px;
+    background-color: #ffedd0;
+}
+.policy-condition{
+    margin: 10px;
+    font-size: small;
+}
+.hero-register-btn{
+    background-color: #ffbd50;
+    padding: 13px 210px;
+    border: 2px solid black;
+    border-radius: 25px;
+    margin: 10px;
+    font-size: 18px;
+}
+.hero-register-btn:hover{
+    border: 2px solid white;
+    background-color: white;
+}
+/* contact form button section here  */
+.contact-form-btn{
+    background-color: #ffbd50;
+    padding: 15px 220px;
+    border: 2px solid black;
+    border-radius: 25px;
+    margin: 10px;
+    font-size: 18px;
+}
+.contact-form-btn:hover{
+    background-color: #ffedd0;
+    border: 2px solid #ffedd0;
+}
+/* hero section slideshow part  */
+.slideshow-section{
+    display: flex;
+}
+.prev{
+    position: absolute;
+    top: 530px;
+    left: 100px;
+    height: 550px;
+    width: 70px;
+    font-size: 40px;
+    background-color: transparent;
+    color: white;
+    border: none;
+}
+.next{
+    position: absolute;
+    top: 530px;
+    left: 1310px;
+    height: 550px;
+    width: 70px;
+    font-size: 40px;
+    background-color: transparent;
+    color: white;
+    border: none;
+}
+.slideshow{
+    position: absolute;
+    overflow: hidden;
+    width: 77%;
+    top: 430px;
+    left: 160px;
+    border-radius: 15px;
+}
+.slidetrack{
+    display: flex;
+    animation: slidetrack 12s linear infinite;
+}
+.slidetrack img{
+    width: 100%;
+    flex-shrink: 0;
+}
+@keyframes slidetrack {
+    0% {
+        transform: translateX(0);
+    }
+    40% {
+        transform: translateX(0);
+    }
+    43% {
+        transform: translateX(-100%);
+    }
+    80% {
+        transform: translateX(-100%);
+    }
+    83% {
+        transform: translateX(-200%);
+    }
+    100% {
+        transform: translateX(-200%);
+    }
+}
+/* hero section featured in part  */
+.featured-in{
+   padding: 50px 215px 50px 170px;
+   background-color: #fbf9f5;
+}
+.featured-in-box{
+    overflow: hidden;
+}
+.featured-in-box p{
+    text-align: center;
+    color: #999;
+}
+/* featured in slideshow 2 */
+.slideshow-2{
+    overflow: hidden;
+    height: 50px;
+}
+.slidetrack-2{
+    display: flex;
+    width: max-content;
+    animation: slide 18s ease-in-out infinite;
+}
+.slideshow-2 img{
+    width: 130px;
+    height: 35px;
+    object-fit: contain;
+    margin: 8px;
+    flex-shrink: 0;
+}
+@keyframes slide {
+    0%, 11.11% {
+        transform: translateX(0);
+    }
+    70% {
+        transform: translateX(-50%);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+/* trainer part and who should attend training course  */
+.card{
+    display: flex;
+    padding: 50px 200px 90px 170px;
+    background-color: #fbf9f5;
+}
+.img-card{
+    height: 350px;
+    width: 550px;
+    border: 10px;
+}
+.img-card img{
+    height: 350px;
+    width: 550px;
+    border-radius: 5px;
+}
+.text-card{
+    width: 500px;
+    padding: 40px 100px 40px 60px;
+    font-size: 18px;
+    text-align: left;
+    color: #333;
+}
+.text-card p{
+    color: #555;
+    font-size: 17px;
+    font-size: 18px;
+}
+/* learning in our SEO taining course  */
+.learning-in-course{
+    padding: 0px 200px 5px 170px;
+    background-color: #fbf9f5;
+}
+.learning-heading h1{
+    text-align: center;
+    font-size: 40px;
+    padding: 20px 0px;
+    color: #333;
+}
+.learning-points{
+    display: flex;
+}
+.learning-points-3{
+    margin-right: 25px;
+}
+.learning-points-3-ul{
+    list-style-type: square;
+    height: 400px;
+}
+.learning-points-3-ul-li{
+    display: flex;
+    align-items: center; 
+}
+.learning-points-3-ul-li div{
+    margin: 25px 0px;
+    padding-left: 25px;
+}
+.learning-points-3-ul-li div h4{
+    font-size: 23px;
+    color: #333;
+} 
+.learning-points-3-ul-li div p{
+    font-size: 16px;
+    color: #555;
+}
+.numbers{
+    display: flex;
+    width: 85px;
+    height: 55px;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffbd50;
+    color: black;
+}
+/* who should attend training course  */
+.card-btn{
+    background-color: #ffbd50;
+    padding: 10px 35px;
+    border-radius: 20px;
+    border: none;
+    border: 2px solid #ffbd50;
+    font-weight: bold;
+    color: #444;
+}
+.card-btn:hover{
+     border: 2px solid black;
+     background-color: white;
+}
+/* course vide representation  */
+.course-video{
+    background-color: #fbf9f5;
+    border: 4px solid #fbf9f5;
+}
+.course-video h1{
+    text-align: center;
+    font-size: 40px;
+    margin-top: 50px;
+    color: #333;
+}
+.course-video img{
+    position: relative;
+    margin-top: 8px;
+    margin-left: 15%;
+    width: 70%;
+    border-radius: 15px;
+}
+.play{
+    position: absolute;
+    top: 3560px;
+    right: 730px;
+    font-size: 70px;
+    color: #ffb83f;
+}
+/* key takeaway section  */
+.key-takeaway{
+    background-color: #fbf9f5;
+    padding: 70px 200px;
+}
+.text-key-takeaway h1{
+    font-size: 40px;
+    color: #333;
+    text-align: center;
+}
+.text-key-takeaway p{
+    font-size: 20px;
+    color: #555;
+    text-align: center;
+    margin-bottom: 50px;
+}
+/* key takeaway card section  */
+.card-key-takeaway-1{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 50px;
+}
+.card-key{
+    width: 300px;
+    height: 350px;
+    background-color: #ffffff;
+}
+.img-card-key{
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+}
+.img-card-key span i{
+    color: #ffbd50;
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
+    background-color: #fbf9f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.text-card-key{
+    height: 190px;
+    text-align: center;
+}
+.text-card-key h1{
+    font-size: 20px;
+    color: #222;
+}
+.text-card-key p{
+    font-size: 15px;
+    color: #555;
+    text-align: center;
+}
+/* review section  */
+.review-section{
+    background-color: #fbf9f5;
+    border: 4px solid #fbf9f5;
+}
+.review-section-text{
+    text-align: center;
+    font-size: 16px;
+    color: #333;
+    margin: 30px;
+}
+.card-show{
+    min-width: 0;
+    overflow: hidden;
+    flex: 1;
+}
+.card-slider{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 220px;
+    width: 100%;
+    width: 70%;
+    position: relative;
+}
+.card-tracker{
+    margin-top: 10px;
+    display: flex;
+    gap: 20px;
+    animation: cardslide 10s ease-in-out infinite;
+}
+.card-slide{
+    display: flex;
+    height: 170px;
+    flex: 0 0 calc(50% - 10px);
+}
+.card-slide-img{
+    width: 120px;
+    flex-shrink: 0;
+}
+.card-slide-img img{
+    height: 100px;
+    width: 100%;
+    object-fit: cover;
+}
+.card-slide-text{
+    padding: 10px 15px;
+}
+.card-slide-text p{
+    color: #555;
+    font-size: 14px;
+    margin: 0;
+}
+.card-slide-text h2{
+    color: #333;
+    font-size: 18px;
+}
+.card-prev,
+.card-next{
+    width: 40px;
+    flex-shrink: 0;
+}
+.card-prev-btn,
+.card-next-btn{
+    width: 35px;
+    height: 35px;
+    border: none;
+    background: transparent;
+    font-size: 30px;
+    cursor: pointer;
+}
+@keyframes cardslide{
+    0% {
+        transform: translateX(0);
+    }
+    40% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(-103%);
+    }
+    90% {
+        transform: translateX(-103%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+/* innovation hub space  */
+.innovation-hub{
+    background-color: #fbf9f5;
+    padding: 50px 250px;
+}
+.innovation-hub-space{
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.75),
+        rgba(0, 0, 0, 0.75)
+    ), url(date-background.jpg);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    height: 380px;
+    border-radius: 15px;
+    padding-top: 70px;
+    font-size: 18px;
+}
+.innovation-rgs-btn{
+    background-color: #ffbd50;
+    border: 2px solid #ffbd50;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+}
+.innovation-rgs-btn:hover{
+    border: 2px solid white;
+    background: transparent;
+    color: white;
+}
+/* sign upsection  */
+.sign-up{
+    background-color: #fbf9f5;
+    padding: 70px 200px;
+}
+.sign-up-area{
+    text-align: center;
+}
+.sign-up-form{
+    height: 200px;
+}
+.sign-up-basic input{
+    height: 45px;
+    width: 500px;
+    margin: 10px;
+    padding-left: 10px;
+    border-radius: 5px;
+    background-color: white;
+    border: 1px solid gray;
+}
+.sign-up-checkbox{
+    font-family: sans-serif;
+    font-size: 14px;
+    margin: 10px;
+}
+.sign-up-btn{
+    border: none;
+    height: 50px;
+    width: 520px;
+    margin: 10px;
+    text-align: center;
+    border-radius: 25px;
+    background-color: #ffb83f;
+    border: 2px solid #ffb83f;
+    font-size: 17px;
+    color: #333;
+    padding: 15px 0px 15px 0px;
+}
+.sign-up-btn:hover{
+    background: #fbf9f5;
+    border: 2px solid black;
+}
+.sign-up-social{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+    height: 50px;
+    padding: 20px 0px;
+}
+.sign-up-logo{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    background-color: #ffb83f;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    overflow: hidden;
+}
+.sign-up-logo:hover{
+    background-color: black;
+    color: #ffb83f;
+}
+/* contact section  */
+.contact-section{
+    background-color: #ffb83f;
+    padding: 100px 200px;
+    display: flex;
+    justify-content: space-between;
+}
+.contact-details{
+    color: #333;
+    font-size: 17px;
+}
+.contact-details p{
+    color: #444;
+}
+.contact-details-p a{
+    color: black;
+    color: #444;
+}
+/* footer section  */
+.footer{
+    background-image: url(Images/IMG-20260928-WA0021.jpg);
+    height: 370px;
+}
+.footer-about{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: gray;
+    height: 290px;
+    padding: 0px 120px;
+}
+.footer-about ul{
+    list-style-type: square;
+}
+.footer-about a{
+    text-decoration: none;
+    color: gray;
+}
+.footer-logo{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    color: gray;
+}
+.footer-logo:hover{
+    color: #ffbd50;
+}
+.copyright{
+    text-align: center;
+    color: gray; 
+    font-size: 15px;
+    padding: 10px;
+}
+.copyright a{
+    color: gray;
+}
