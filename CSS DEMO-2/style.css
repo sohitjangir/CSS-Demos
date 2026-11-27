@@ -1,0 +1,456 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+}
+/* Header section */
+.header{
+    border: 2px solid black;
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: sticky;
+    top: 0%;
+    z-index: 1;
+
+}
+/* In header company logo part  */
+.header-logo{
+    display: flex;
+    align-items: center;
+}
+.header-logo h1{
+    font-size: 30px;
+}
+.header-logo:hover{
+    cursor: pointer;
+}
+/* In header navigation bar part  */
+.header-navbar{
+    display: flex;
+    border-left: 1px solid gray;
+}
+.header-navbar a{
+    text-decoration: none;
+    color: black;
+    padding: 50px 25px;
+    border-right: 1px solid gray;
+}
+.header-navbar a:hover{
+    background-color: #ee5057;
+    color: white;
+    cursor: pointer;
+}
+/* Hero section */
+.hero{
+    position: relative;
+    background-image: url(Images/bg-img-1.jpg);
+    height: 510px;
+    width: 1513px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+/* Hero section box part */
+.hero-box{
+    position: absolute;
+    top: 150px;
+    left: 260px;
+    height: 210px;
+    width: 1000px;
+    background-color: white;
+    display: flex;
+}
+/* Hero box form part */
+.hero-form{
+    /* width: 900px; */
+    margin: 20px 50px;
+}
+/* Form upper part */
+.upper-form{
+    display: flex;
+    justify-content: space-between;
+    width: 875px;
+    margin-bottom: 15px;
+}
+.upper-form-details{
+    border: 1px solid gray;
+    height: 45px;
+    width: 270px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    padding-left: 10px;
+}
+.upper-form i{
+    color: #ee5057;
+}
+.upper-form input{
+    border: none;
+    outline: none;
+}
+/* Form middle part */
+.middle-form{
+    display: flex;
+    justify-content: space-between;
+    width: 875px;
+    margin-bottom: 15px;
+}
+.middle-form-details{
+    border: 1px solid gray;
+    height: 45px;
+    width: 200px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    padding-left: 10px;
+}
+.middle-form i{
+    color: #ee5057;
+    margin-right: 10px;
+}
+.middle-form-details select{
+    border: none;
+    width: 170px;
+    border: none;
+    outline: none;
+}
+.middle-form button{
+    height: 45px;
+    width: 200px;
+    justify-content: left;
+    align-items: center;
+    background-color: #ee5057;
+    color: white;
+    border: none;
+}
+.middle-form button:hover{
+    cursor: pointer;
+    background-color: #de3139;
+}
+/* Form lower part */
+.lower-form{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.lower-form p{
+    color: #777;
+    font-size: 15px;
+    font-weight: 500;
+}
+.lower-form a{
+    text-decoration: none;
+    color: #ee5057;
+}
+/* Newsletter section */
+.newsletter{
+    text-align: center;
+    height: 230px;
+    width: 1513px;
+    background-color: #ee5057;
+    color: white;
+    position: relative;
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        100% 75%,
+        50% 100%,
+        0 75%
+    );
+}
+.newsletter h1{
+    font-size: 50px;
+    padding-top: 50px;
+    font-weight: 200;
+}
+.newsletter p{
+    padding-top: 15px;
+    padding-bottom: 20px;
+}
+.newsletter-content button{
+    background-color: #ee5057;
+    color: white;
+    border: 1px solid white;
+    border-bottom: none;
+    padding: 10px 20px;
+    text-align: center;
+}
+/* Hero cards section */
+.hero-cards{
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 70px 0px;
+}
+.hero-cards-crd{
+    height: 355px;
+    width: 340px;
+    text-align: center;
+}
+.hero-cards-crd i{
+    padding-top: 40px;
+    font-size: 6em;
+    color: #ee5057;
+    padding-bottom: 20px;
+}
+.hero-cards-crd h1{
+    color: #ee5057;
+    font-size: 20px;
+    padding-bottom: 20px;
+    font-weight: 550;
+}
+.hero-cards-crd a{
+    display: block;
+    text-decoration: none;
+    color: #ee5057;
+    margin-top: 30px;
+}
+/* Travel card section  */
+.travel-card{
+    background-color: #e9ecef;
+    height: 750px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.travel-places{
+    height: 520px;
+    width: 370px;
+    background-color: white;
+}
+.text-card{
+    text-align: left;
+    padding: 30px 20px;
+}
+.text-card h1{
+    font-size: 18px;
+    padding-bottom: 10px;
+    font-weight: 550;
+}
+.text-card button{
+    display: block;
+    text-align: center;
+}
+.text-cardbutton{
+    margin: 30px 30px;
+}
+.text-card a{
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 15px 30px;
+    margin-top: 30px;
+    background-color: #ee5057;
+    color: white;
+}
+.text-card a:hover{
+    cursor: pointer;
+    background-color: #de3139;
+}
+.travel-continent{
+    height: 520px;
+    width: 370px;
+    background-color: white;
+}
+.text-cont{
+    background-color: #ee5057;
+    color: white;
+    padding: 15px 20px;
+    font-size: 14px;
+    font-weight: 200;
+}
+.img-cont-name{
+    background-color: #e9ecef;
+    display: flex;
+    align-items: center;
+    margin: 20px 15px;
+}
+.img-cont-name h2{
+    font-size: 16px;
+    font-weight: 550;
+    padding-left: 20px;
+}
+.img-cont-name:hover{
+    color: #ee5057;
+    background-color: #ddd;
+}
+/* Video part  */
+.video{
+    height: 515px;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+.video video{
+    height: 100%;
+    width: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: top;
+}
+.video::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.80);
+    z-index: 0;
+}
+.video button{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 60px;
+    width: 60px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.video button i{
+    color: black;
+    font-size: 45px;
+    z-index: -1;
+}
+/* Asia card part  */
+.asia{
+    background-image: url(Images/bg-img-2.jpg);
+    position: relative;
+    width: 100%;
+    height: 100%;
+    width: 1513px;
+    height: 900px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: cover;
+}
+.asia-sgn{
+    position: absolute;
+    top: 390px;
+    left: 200px;
+    font-size: 25px;
+}
+.asia-sgn h2{
+    color: #ee5057;
+}
+.asia-card{
+    background: white;
+    height: 704px;
+    width: 712px;
+    position: absolute;
+    top: 100px;
+    left: 530px;
+    padding: 30px 30px;
+}
+.card{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    font-size: 14px;
+    padding-bottom: 20px;
+}
+.card h2{
+    font-weight: 300;
+    padding-left: 25px;
+}
+.card p{
+    color: #777;
+    padding-left: 25px;
+}
+.card-1{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    font-size: 14px;
+    padding-bottom: 20px;
+}
+.card-1 h2{
+    color: #ee5057;
+    font-weight: 300;
+    padding-left: 25px;
+}
+.card-1 p{
+    color: #777;
+    padding-left: 25px;
+}
+.card a{
+    display: inline;
+    background: none;
+    border: none;
+    width: auto;
+    padding-left: 25px;
+    text-align: left;
+    text-decoration: none;
+    color: #ee5057;
+}
+/* About section  */
+.about{
+    background-image: url(Images/bg-img-3.jpg);
+    height: 630px;
+    width: 1515px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top: 60px;
+    position: relative;
+}
+.about-map{
+    position: absolute;
+    top: 120px;
+    left: 200px;
+}
+.about-form{
+    position: absolute;
+    top: 120px;
+    left: 870px;
+    border: 2px solid green;
+    height: 430px;
+    width: 370px;
+    background-color: white;
+    padding: 30px;
+}
+.about-form input{
+    color: #e9ecef;
+    margin-bottom: 20px;
+    padding: 10px 190px 10px 10px;
+    background-color: #e9ecef;
+    border: none;
+}
+.about-form textarea{
+    background-color: #e9ecef;
+    border: none;
+    padding-left: 10px;
+    padding-top: 10px;
+}
+.about-form button{
+    margin-top: 20px;
+    padding: 10px 120px 10px 100px;
+    text-align: center;
+    border: none;
+    background-color: #ee5057;
+    color: white;
+}
+.about-form button:hover{
+    background-color: #de3139;
+    cursor: pointer;
+}
+/* Footer section  */
+.footer{
+    background-color: #1f3646;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 72px;
+    color: white;
+}
