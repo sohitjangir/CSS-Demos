@@ -1,29 +1,31 @@
 # CSS Demos
 
-A collection of three HTML and CSS demo websites created while learning frontend development.
+A collection of three website recreation exercises built while learning frontend development with HTML and CSS.
 
 ## Projects
 
-| Project | Description | Live Demo |
+| Project | Website type | Live preview |
 |---|---|---|
-| Demo 1 | First HTML and CSS website experiment | [View Demo 1](./Demo-1/) |
-| Demo 2 | Second HTML and CSS website experiment | [View Demo 2](./Demo-2/) |
-| Demo 3 | Third HTML and CSS website experiment | [View Demo 3](./Demo-3/) |
+| **Corso** | SEO training / education landing page | [View Corso](https://sohitjangir.github.io/CSS-Demos/CSS%20DEMO-1/) |
+| **Level** | Travel and destination website | [View Level](https://sohitjangir.github.io/CSS-Demos/CSS%20DEMO-2/) |
+| **Wix – GH Getaway** | Vacation rental / hospitality website | [View GH Getaway](https://sohitjangir.github.io/CSS-Demos/CSS%20DEMO-3/) |
 
 ## Technologies
 
 - HTML5
 - CSS3
-- Responsive design
+- Responsive layout techniques
 
-## Live Website
+## Purpose
 
-Visit the [CSS Demos portfolio](https://sohitjangir.github.io/CSS-Demos/).
+These projects are practice recreations based on existing website designs. They helped me practise webpage structure, typography, spacing, visual hierarchy, layouts and responsive styling as part of my frontend development learning journey.
 
-## About
+They are learning exercises, not client or commercial projects.
 
-This repository brings together my HTML and CSS practice projects. I use these demos to practise webpage structure, styling, layouts and responsive design as I continue learning frontend development.
+## Live collection
+
+[Visit the CSS Demos homepage](https://sohitjangir.github.io/CSS-Demos/)
 
 ## Author
 
-**Sohit Jangir** · [GitHub](https://github.com/sohitjangir)
+**Sohit Jangir** · [GitHub profile](https://github.com/sohitjangir)

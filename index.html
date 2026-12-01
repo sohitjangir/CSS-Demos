@@ -3,98 +3,139 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="A collection of HTML and CSS practice projects by Sohit Jangir.">
+  <meta name="description" content="Three HTML and CSS website recreations by Sohit Jangir — Corso, Level and Wix.">
+  <meta name="theme-color" content="#0b1017">
   <title>CSS Demos | Sohit Jangir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="./" aria-label="CSS Demos home">
       <span class="brand-mark">SJ</span>
-      <span>CSS<span class="brand-light">Demos</span></span>
+      <span>CSS<span class="brand-muted">Demos</span></span>
     </a>
-    <a class="github-link" href="https://github.com/sohitjangir/CSS-Demos" target="_blank" rel="noopener noreferrer">
-      View repository <span aria-hidden="true">↗</span>
-    </a>
+    <nav class="header-nav" aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a class="github-link" href="https://github.com/sohitjangir/CSS-Demos" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
   </header>
 
   <main>
     <section class="hero">
-      <p class="eyebrow"><span class="eyebrow-line"></span> FRONTEND DEVELOPMENT · PROJECT COLLECTION</p>
-      <h1>Learning by <span>building.</span></h1>
-      <p class="hero-copy">
-        A collection of small websites and interface experiments built with
-        HTML and CSS. Each project is a step in my frontend development journey.
-      </p>
-      <a class="primary-link" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
-      <div class="hero-note"><span class="status-dot"></span> Built with HTML &amp; CSS</div>
+      <div class="hero-copy-wrap">
+        <p class="eyebrow"><span class="eyebrow-line"></span> FRONTEND DEVELOPMENT · LEARNING COLLECTION</p>
+        <h1>Exploring web design <span>through code.</span></h1>
+        <p class="hero-copy">A collection of website recreation projects built while learning HTML and CSS. Each one helped me practise turning a design into a structured, styled webpage.</p>
+        <div class="hero-actions">
+          <a class="primary-link" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="https://github.com/sohitjangir/CSS-Demos" target="_blank" rel="noopener noreferrer">View source code <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-meta"><span class="status-dot"></span> 3 website recreations <span class="meta-divider">/</span> HTML5 &amp; CSS3</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-window">
+          <div class="window-bar"><i></i><i></i><i></i><span>web-layout.css</span></div>
+          <div class="code-lines"><b></b><i></i><i></i><em></em><i></i><b></b><i></i><em></em></div>
+          <div class="art-chip chip-one">HTML</div><div class="art-chip chip-two">CSS</div>
+        </div>
+        <span class="art-spark spark-one">✳</span><span class="art-spark spark-two">＋</span>
+      </div>
     </section>
 
     <section class="projects" id="projects">
       <div class="section-heading">
-        <div>
-          <p class="eyebrow">THE COLLECTION</p>
-          <h2>Selected demos</h2>
-        </div>
-        <p class="section-caption">Three projects · One learning journey</p>
+        <div><p class="eyebrow">THE COLLECTION</p><h2>Selected projects<span class="heading-period">.</span></h2></div>
+        <p class="section-caption">Three different layouts. One ongoing learning journey.</p>
       </div>
 
       <div class="project-grid">
         <article class="project-card">
-          <div class="card-top"><span class="project-number">01</span><span class="card-tag">HTML · CSS</span></div>
-          <div class="preview preview-one" aria-hidden="true">
-            <div class="preview-window"><i></i><i></i><i></i><div class="preview-content"><b></b><span></span><span></span><em></em></div></div>
-          </div>
+          <a class="project-preview corso-preview" href="CSS%20DEMO-1/" target="_blank" rel="noopener noreferrer" aria-label="Open Corso live project">
+            <div class="mini-browser">
+              <div class="mini-browser-bar"><i></i><i></i><i></i><span>CORSO / SEO TRAINING</span></div>
+              <div class="corso-screen">
+                <div class="mini-nav"><b>CORSO</b><span>ABOUT　COURSE　CONTACT</span></div>
+                <div class="corso-content"><small>LEARN SEO THE RIGHT WAY</small><strong>SEO Training<br>Course</strong><span class="mini-lines"></span><i>REGISTER NOW</i></div>
+                <div class="corso-side-shape"></div>
+              </div>
+            </div>
+            <span class="preview-label">01 / EDUCATION</span>
+          </a>
           <div class="card-body">
-            <h3>Demo 01</h3>
-            <p>Explore my first HTML and CSS website experiment.</p>
-            <a class="project-link" href="CSS%20DEMO-1/">View project <span aria-hidden="true">↗</span></a>
+            <div class="card-kicker"><span>01</span><span>HTML · CSS</span></div>
+            <h3>Corso</h3>
+            <p>An SEO training landing page with course information, registration form and structured content sections.</p>
+            <a class="project-link" href="CSS%20DEMO-1/" target="_blank" rel="noopener noreferrer">Live preview <span aria-hidden="true">↗</span></a>
           </div>
         </article>
 
         <article class="project-card">
-          <div class="card-top"><span class="project-number">02</span><span class="card-tag">HTML · CSS</span></div>
-          <div class="preview preview-two" aria-hidden="true">
-            <div class="preview-layout"><div class="preview-sidebar"></div><div class="preview-main"><b></b><span></span><span></span><div></div></div></div>
-          </div>
+          <a class="project-preview level-preview" href="CSS%20DEMO-2/" target="_blank" rel="noopener noreferrer" aria-label="Open Level live project">
+            <div class="mini-browser">
+              <div class="mini-browser-bar"><i></i><i></i><i></i><span>LEVEL / TRAVEL</span></div>
+              <div class="level-screen">
+                <div class="level-nav"><b>LEVEL</b><span>HOME　DESTINATIONS　CONTACT</span></div>
+                <div class="level-title">Discover your<br><strong>next journey.</strong></div>
+                <div class="level-search"><span>Destination</span><span>Check in</span><b>SEARCH</b></div>
+                <div class="level-hills"></div>
+              </div>
+            </div>
+            <span class="preview-label">02 / TRAVEL</span>
+          </a>
           <div class="card-body">
-            <h3>Demo 02</h3>
-            <p>Explore my second HTML and CSS website experiment.</p>
-            <a class="project-link" href="CSS%20DEMO-2/">View project <span aria-hidden="true">↗</span></a>
+            <div class="card-kicker"><span>02</span><span>HTML · CSS</span></div>
+            <h3>Level</h3>
+            <p>A travel website layout featuring a destination search area, recommended places and content cards.</p>
+            <a class="project-link" href="CSS%20DEMO-2/" target="_blank" rel="noopener noreferrer">Live preview <span aria-hidden="true">↗</span></a>
           </div>
         </article>
 
         <article class="project-card">
-          <div class="card-top"><span class="project-number">03</span><span class="card-tag">HTML · CSS</span></div>
-          <div class="preview preview-three" aria-hidden="true">
-            <div class="preview-profile"><div class="preview-avatar"></div><b></b><span></span><div class="preview-bars"><i></i><i></i><i></i></div></div>
-          </div>
+          <a class="project-preview wix-preview" href="CSS%20DEMO-3/" target="_blank" rel="noopener noreferrer" aria-label="Open Wix live project">
+            <div class="mini-browser">
+              <div class="mini-browser-bar"><i></i><i></i><i></i><span>GH GETAWAY / WIX</span></div>
+              <div class="wix-screen">
+                <div class="wix-nav"><b>GH GETAWAY</b><span>HOME　ABOUT　CONTACT</span></div>
+                <div class="wix-title">Find Your Bliss<span>Your Perfect Vacation Awaits</span><i>EXPLORE MORE</i></div>
+                <div class="wix-sun"></div><div class="wix-land"></div>
+              </div>
+            </div>
+            <span class="preview-label">03 / HOSPITALITY</span>
+          </a>
           <div class="card-body">
-            <h3>Demo 03</h3>
-            <p>Explore my third HTML and CSS website experiment.</p>
-            <a class="project-link" href="CSS%20DEMO-3/">View project <span aria-hidden="true">↗</span></a>
+            <div class="card-kicker"><span>03</span><span>HTML · CSS</span></div>
+            <h3>Wix · GH Getaway</h3>
+            <p>A vacation-rental business website focused on visual presentation, service highlights and contact details.</p>
+            <a class="project-link" href="CSS%20DEMO-3/" target="_blank" rel="noopener noreferrer">Live preview <span aria-hidden="true">↗</span></a>
           </div>
         </article>
       </div>
+      <p class="collection-note">These are learning exercises and website recreations based on existing designs, not client projects.</p>
     </section>
 
-    <section class="about">
-      <div>
-        <p class="eyebrow">ABOUT THIS REPOSITORY</p>
-        <h2>Small projects.<br><span>Consistent progress.</span></h2>
+    <section class="about" id="about">
+      <div class="about-heading">
+        <p class="eyebrow">BEHIND THE REPOSITORY</p>
+        <h2>Learning by making.<br><span>Improving with every build.</span></h2>
       </div>
-      <p>
-        This repository brings my HTML and CSS demos together in one place.
-        I use these projects to practise page structure, styling, layouts and
-        responsive design as I continue learning frontend development.
-      </p>
+      <div class="about-content">
+        <p>This collection brings together three practice websites created during my frontend learning journey. Rebuilding different kinds of pages gave me hands-on experience with page structure, styling, spacing, layouts and responsive design.</p>
+        <div class="skill-list"><span>HTML5</span><span>CSS3</span><span>Page layout</span><span>Responsive styling</span></div>
+        <a class="about-link" href="https://github.com/sohitjangir" target="_blank" rel="noopener noreferrer">More on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <span>© <span id="year">2026</span> Sohit Jangir</span>
-    <span>Made while learning frontend development</span>
-    <a href="https://github.com/sohitjangir" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    <a class="footer-brand" href="./">SJ <span>CSS Demos</span></a>
+    <span>Built while learning frontend development.</span>
+    <a href="https://github.com/sohitjangir/CSS-Demos" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a>
+    <span class="copyright">© 2026 Sohit Jangir</span>
   </footer>
 </body>
 </html>
